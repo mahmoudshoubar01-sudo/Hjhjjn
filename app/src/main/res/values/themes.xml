@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CodeForge" parent="android:Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/kodo_white</item>
+        <item name="android:colorBackground">@color/kodo_white</item>
+        <item name="android:statusBarColor">@color/kodo_white</item>
+        <item name="android:navigationBarColor">@color/kodo_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

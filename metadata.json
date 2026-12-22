@@ -1,0 +1,6 @@
+{
+  "name": "KODO",
+  "description": "Local-first, open-source native Android IDE with offline AI runtime, real filesystem explorer, multi-language code editor, terminal, quality self-repair engine, XML designer, SDK/APK tools, and Git inspector. CODE. CREATE. BUILD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
